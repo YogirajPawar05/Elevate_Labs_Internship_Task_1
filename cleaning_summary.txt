@@ -1,0 +1,22 @@
+DATA CLEANING SUMMARY
+=====================
+Dataset: Customer Personality Analysis
+Input shape: 2240 rows x 29 columns
+Output shape: 2240 rows x 29 columns
+
+Changes made:
+1. Standardized column names to lowercase snake_case.
+2. Trimmed leading/trailing whitespace from text columns.
+3. Parsed dt_customer using source format DD-MM-YYYY and exported ISO YYYY-MM-DD.
+4. Filled 24 missing Income values with median (51381.5).
+5. Removed 0 exact duplicate rows.
+
+Validation:
+- Missing values remaining: 0
+- Exact duplicate rows remaining: 0
+- Rows retained: 2240 of 2240
+
+Data quality notes:
+- Rare marital-status labels (Alone, Absurd, YOLO) were preserved.
+- Maximum observed income before cleaning: 666,666; flagged for investigation, not removed.
+- No outlier records were deleted automatically.
